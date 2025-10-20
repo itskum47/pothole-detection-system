@@ -1,0 +1,39 @@
+{
+  "name": "pothole-detection-system",
+  "version": "1.0.0",
+  "description": "Complete pothole detection and reporting system",
+  "main": "index.js",
+  "scripts": {
+    "setup": "npm run setup:mobile && npm run setup:web && npm run setup:firebase",
+    "setup:mobile": "cd mobile-app && npm install",
+    "setup:web": "cd web-app && npm install",
+    "setup:firebase": "cd firebase-backend && npm install",
+    "dev:mobile": "cd mobile-app && npm start",
+    "dev:web": "cd web-app && npm run dev",
+    "dev:firebase": "cd firebase-backend && npm run serve",
+    "build:all": "npm run build:web && npm run build:mobile",
+    "build:web": "cd web-app && npm run build",
+    "build:mobile": "cd mobile-app && npm run build",
+    "deploy:web": "cd web-app && npm run build && firebase deploy --only hosting",
+    "deploy:functions": "cd firebase-backend && firebase deploy --only functions"
+  },
+  "keywords": [
+    "pothole",
+    "detection",
+    "react-native",
+    "nextjs",
+    "firebase",
+    "n8n",
+    "mobile-app",
+    "web-app"
+  ],
+  "author": "Kumar Mangalam",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/itskum47/piepeline.git"
+  },
+  "dependencies": {
+    "@types/google.maps": "^3.58.1"
+  }
+}

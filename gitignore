@@ -1,0 +1,22 @@
+# Node
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Build
+dist/
+build/
+.env
+.DS_Store
+
+# Figma files
+*.fig
+*.sketch
+
+# Firebase
+firebase-debug.log
+
+# n8n
+.n8n/
+
